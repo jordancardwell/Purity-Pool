@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 118" role="img" aria-labelledby="title desc">
+  <title id="title">Purity Pool</title>
+  <desc id="desc">A wave-shaped P beside the Purity Pool wordmark</desc>
+  <g fill="none" fill-rule="evenodd">
+    <path fill="#0B3657" d="M7 97C29 76 41 55 50 29 60 2 88-4 112 6c26 11 35 43 18 62-12 13-34 17-50 8V98H7Zm75-43c9 7 25 4 31-5 6-10 0-24-12-26-13-2-19 8-19 31Z"/>
+    <path d="M83 97V40c0-10 6-17 15-17 11 0 17 12 12 21-4 7-14 9-21 5" stroke="#C7A44B" stroke-width="6" stroke-linecap="round"/>
+    <text x="148" y="78" fill="#0B3657" font-family="Arial Narrow,Helvetica Neue,Arial,sans-serif" font-size="58" font-weight="300" letter-spacing="1.2">PURITY POOL</text>
+    <path fill="#28A9DF" d="M148 92h416v3H148z"/>
+  </g>
+</svg>

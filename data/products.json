@@ -1,0 +1,322 @@
+[
+  {
+    "slug": "spa-scoop",
+    "name": "Spa Scoop",
+    "category": "Scoops & Rakes",
+    "tagline": "Small, light and easily maneuvered in tight spaces.",
+    "description": "A 14-inch super-strong frame sized for spas and compact water features. Choose visible blue Standard mesh or superfine Silt mesh for pollen and tiny debris.",
+    "frame": "14-inch frame",
+    "applications": ["Residential", "Professional"],
+    "image": "assets/images/spa-scoop.webp",
+    "featured": true,
+    "options": [
+      {"bag":"Standard","depth":"16 in.","code":"SSSTD"},
+      {"bag":"Silt","depth":"16 in.","code":"SSSLT"}
+    ]
+  },
+  {
+    "slug": "ultra-lite",
+    "name": "Ultra-Lite",
+    "category": "Scoops & Rakes",
+    "tagline": "The original scoop-and-rake design, refined.",
+    "description": "Lightweight, durable and economical, with an 18-inch aluminum frame and four useful bag configurations. The lineage traces to Purity Pool's original 1971 SuperScoop.",
+    "frame": "18-inch frame",
+    "applications": ["Residential", "Professional"],
+    "image": "assets/images/ultra-lite.webp",
+    "featured": true,
+    "options": [
+      {"bag":"Standard","depth":"16 in.","code":"ULSTD"},
+      {"bag":"Rag Bag","depth":"20 in.","code":"ULRB"},
+      {"bag":"Tuff Duty","depth":"20 in.","code":"ULTD"},
+      {"bag":"Silt","depth":"20 in.","code":"ULSLT"}
+    ]
+  },
+  {
+    "slug": "fenix",
+    "name": "FENIX",
+    "category": "Scoops & Rakes",
+    "tagline": "Modular construction. Quick, easy replacement parts.",
+    "description": "An 18-inch professional frame built around a replaceable leading edge, slide-on bag and Enforcer handle—so hard-working tools can be renewed instead of discarded.",
+    "frame": "18-inch frame",
+    "applications": ["Professional", "Residential"],
+    "image": "assets/images/fenix.webp",
+    "featured": true,
+    "replacementNote": "Compatible with FENIX replacement bags, Leading Edge LEFX, Enforcer handle RHFX and Spring Lock SL.",
+    "options": [
+      {"bag":"Standard","depth":"16 in.","code":"FXSTD"},
+      {"bag":"Tuff Duty","depth":"16 in.","code":"FXTD"},
+      {"bag":"Silt","depth":"16 in.","code":"FXSLT"}
+    ]
+  },
+  {
+    "slug": "fenix-replacement-parts",
+    "name": "FENIX Replacement Parts",
+    "category": "Replacement Parts",
+    "tagline": "Renew the parts that work the hardest.",
+    "description": "Slide-on bags, snap-on leading edge, Enforcer handle and top-quality Spring Lock for the modular FENIX system.",
+    "applications": ["Professional", "Residential"],
+    "image": "assets/images/fenix-parts.webp",
+    "options": [
+      {"bag":"Standard","depth":"Replacement bag","code":"RNFXSTD"},
+      {"bag":"Tuff Duty","depth":"Replacement bag","code":"RNFXTD"},
+      {"bag":"Silt","depth":"Replacement bag","code":"RNFXSLT"},
+      {"bag":"Part","depth":"Leading Edge","code":"LEFX"},
+      {"bag":"Part","depth":"Enforcer Handle","code":"RHFX"},
+      {"bag":"Part","depth":"Spring Lock","code":"SL"}
+    ]
+  },
+  {
+    "slug": "phantom",
+    "name": "Phantom",
+    "category": "Scoops & Rakes",
+    "tagline": "A larger modular rake built to stay in service.",
+    "description": "A 19-inch strong, lightweight frame with quickly replaceable components and three deep-bag choices for demanding pool routes.",
+    "frame": "19-inch frame",
+    "applications": ["Professional", "Commercial"],
+    "image": "assets/images/phantom.webp",
+    "featured": true,
+    "replacementNote": "Compatible with Phantom replacement bags, Leading Edge LEPH, Enforcer handle RHPH and Spring Lock SL.",
+    "options": [
+      {"bag":"Rag Bag","depth":"16 in.","code":"PHRB"},
+      {"bag":"Tuff Duty","depth":"16 in.","code":"PHTD"},
+      {"bag":"Silt","depth":"16 in.","code":"PHSLT"}
+    ]
+  },
+  {
+    "slug": "phantom-replacement-parts",
+    "name": "Phantom Replacement Parts",
+    "category": "Replacement Parts",
+    "tagline": "A complete modular service system.",
+    "description": "Replacement bags slide over the frame; the durable rim snaps on and off; the Enforcer handle and Spring Lock complete the rebuild.",
+    "applications": ["Professional", "Commercial"],
+    "image": "assets/images/phantom-parts.webp",
+    "options": [
+      {"bag":"Rag Bag","depth":"Replacement bag","code":"RNPHRB"},
+      {"bag":"Tuff Duty","depth":"Replacement bag","code":"RNPHTD"},
+      {"bag":"Silt","depth":"Replacement bag","code":"RNPHSLT"},
+      {"bag":"Part","depth":"Leading Edge","code":"LEPH"},
+      {"bag":"Part","depth":"Enforcer Handle","code":"RHPH"},
+      {"bag":"Part","depth":"Spring Lock","code":"SL"}
+    ]
+  },
+  {
+    "slug": "catch-22",
+    "name": "Catch-22",
+    "category": "Scoops & Rakes",
+    "tagline": "Big 22-inch capacity with modular serviceability.",
+    "description": "A broad, strong and lightweight frame paired with deep Rag Bag or Tuff Duty mesh for large cleanups without a throwaway tool.",
+    "frame": "22-inch frame",
+    "applications": ["Professional", "Commercial"],
+    "image": "assets/images/catch-22.webp",
+    "replacementNote": "Compatible with Catch-22 replacement bags, Leading Edge LECT, Enforcer handle RHCT and Spring Lock SL.",
+    "options": [
+      {"bag":"Rag Bag","depth":"20 in.","code":"CTRB"},
+      {"bag":"Tuff Duty","depth":"20 in.","code":"CTTD"}
+    ]
+  },
+  {
+    "slug": "catch-22-replacement-parts",
+    "name": "Catch-22 Replacement Parts",
+    "category": "Replacement Parts",
+    "tagline": "Keep the 22-inch workhorse working.",
+    "description": "Replacement bags, a snap-on Leading Edge, Enforcer handle and Spring Lock for the Catch-22 modular frame.",
+    "applications": ["Professional", "Commercial"],
+    "image": "assets/images/catch-22-parts.webp",
+    "options": [
+      {"bag":"Rag Bag","depth":"Replacement bag","code":"RNCTRB"},
+      {"bag":"Tuff Duty","depth":"Replacement bag","code":"RNCTTD"},
+      {"bag":"Part","depth":"Leading Edge","code":"LECT"},
+      {"bag":"Part","depth":"Enforcer Handle","code":"RHCT"},
+      {"bag":"Part","depth":"Spring Lock","code":"SL"}
+    ]
+  },
+  {
+    "slug": "pelican-featherweight",
+    "name": "Pelican Featherweight",
+    "category": "Scoops & Rakes",
+    "tagline": "Professional quality made wonderfully easy to use.",
+    "description": "An ultra-maneuverable 16-inch big-mouth frame for residential pools. Bright color stays visible underwater, with four bag styles from shallow Skimmer to superfine Silt.",
+    "frame": "16-inch big-mouth frame",
+    "applications": ["Residential"],
+    "image": "assets/images/pelican-featherweight.webp",
+    "options": [
+      {"bag":"Standard","depth":"16 in.","code":"PCSTD"},
+      {"bag":"Leaf Chaser","depth":"16 in.","code":"PCLC"},
+      {"bag":"Silt","depth":"16 in.","code":"PCSLT"},
+      {"bag":"Skimmer","depth":"3 in.","code":"PCSKM"}
+    ]
+  },
+  {
+    "slug": "pelican-pro",
+    "name": "Pelican Pro",
+    "category": "Scoops & Rakes",
+    "tagline": "Pelican maneuverability, built for the professional.",
+    "description": "The ultimate in durability and maneuverability: an 18-inch big-mouth frame with five bag choices, a replaceable Leading Edge and full ReNew Kit support.",
+    "frame": "18-inch big-mouth frame",
+    "applications": ["Professional", "Commercial"],
+    "image": "assets/images/pelican-pro.webp",
+    "replacementNote": "Leading Edge LEPP. Create a ReNew Kit code by adding RK before the whole-product code (example: RKPPTD). Spring Lock SL.",
+    "options": [
+      {"bag":"Rag Bag","depth":"20 in.","code":"PPRB"},
+      {"bag":"Tuff Duty","depth":"20 in.","code":"PPTD"},
+      {"bag":"Leaf Chaser","depth":"20 in.","code":"PPLC"},
+      {"bag":"Silt","depth":"20 in.","code":"PPSLT"},
+      {"bag":"Skimmer","depth":"3 in.","code":"PPSKM"}
+    ]
+  },
+  {
+    "slug": "pro-lite",
+    "name": "Pro-Lite",
+    "category": "Scoops & Rakes",
+    "tagline": "A long-time favorite of the service professional.",
+    "description": "An 18-inch wide, super-strong frame with four practical bag configurations and the rebuildable Leading Edge/ReNew Kit system.",
+    "frame": "18-inch wide frame",
+    "applications": ["Professional", "Commercial"],
+    "image": "assets/images/pro-lite.webp",
+    "replacementNote": "Leading Edge LEPL. Add RK before the whole-product code for a ReNew Kit (example: RKPLTD). Spring Lock SL.",
+    "options": [
+      {"bag":"Standard","depth":"16 in.","code":"PLSTD"},
+      {"bag":"Rag Bag","depth":"20 in.","code":"PLRB"},
+      {"bag":"Tuff Duty","depth":"20 in.","code":"PLTD"},
+      {"bag":"Silt","depth":"20 in.","code":"PLSLT"}
+    ]
+  },
+  {
+    "slug": "red-baron",
+    "name": "Red Baron",
+    "category": "Scoops & Rakes",
+    "tagline": "The gold standard among professionals.",
+    "description": "Purity Pool's flagship: a 20-inch wide, super-strong frame designed for efficient, durable daily service.",
+    "frame": "20-inch wide frame",
+    "applications": ["Professional", "Commercial"],
+    "image": "assets/images/red-baron.webp",
+    "featured": true,
+    "replacementNote": "Leading Edge LERB. Add RK before the whole-product code for a ReNew Kit (example: RKRBTD). Spring Lock SL.",
+    "options": [
+      {"bag":"Rag Bag","depth":"20 in.","code":"RBRB"},
+      {"bag":"Tuff Duty","depth":"20 in.","code":"RBTD"},
+      {"bag":"Leaf Chaser","depth":"20 in.","code":"RBLC"}
+    ]
+  },
+  {
+    "slug": "gator",
+    "name": "Gator",
+    "category": "Scoops & Rakes",
+    "tagline": "Fast and efficient for the big jobs.",
+    "description": "A 24-inch frame for commercial pools, ponds and fountains. Surprisingly maneuverable, easy to empty and ready for high-volume cleanups.",
+    "frame": "24-inch wide frame",
+    "applications": ["Professional", "Commercial"],
+    "image": "assets/images/gator.webp",
+    "replacementNote": "Leading Edge LEGT. Add RK before the whole-product code for a ReNew Kit (example: RKGTTD). Spring Lock SL.",
+    "options": [
+      {"bag":"Rag Bag","depth":"24 in.","code":"GTRB"},
+      {"bag":"Tuff Duty","depth":"24 in.","code":"GTTD"},
+      {"bag":"Leaf Chaser","depth":"24 in.","code":"GTLC"}
+    ]
+  },
+  {
+    "slug": "trash-collector",
+    "name": "Trash Collector",
+    "category": "Scoops & Rakes",
+    "tagline": "For the truly huge piles.",
+    "description": "A 22-inch wide frame, 14-inch open mouth and 26-inch tapered Leaf Chaser bag. It fills quickly with low drag, so fewer motions stir up less debris.",
+    "frame": "22-inch frame / 14-inch mouth",
+    "applications": ["Professional", "Commercial"],
+    "image": "assets/images/trash-collector.webp",
+    "replacementNote": "Leading Edge LETC. ReNew Kit RKTCLC. Spring Lock SL.",
+    "options": [{"bag":"Leaf Chaser","depth":"26 in.","code":"TCLC"}]
+  },
+  {
+    "slug": "superrake-40",
+    "name": "SuperRake 40",
+    "category": "Pull Rakes",
+    "tagline": "Make child's play out of seasonal cleanups.",
+    "description": "A 40-inch-wide pull rake for ponds, commercial pools and windstorm cleanups. It replaces clumsy leaf vacuums and empties easily.",
+    "frame": "40 in. W × 24 in. D",
+    "applications": ["Professional", "Commercial"],
+    "image": "assets/images/superrake-40.webp",
+    "replacementNote": "Add RK before the whole-product code for a ReNew Kit (example: RKSR40TD). Spring Lock SL.",
+    "options": [
+      {"bag":"Tuff Duty","depth":"24 in.","code":"SR40TD"},
+      {"bag":"Leaf Chaser","depth":"24 in.","code":"SR40LC"}
+    ]
+  },
+  {
+    "slug": "skimmerrake-48",
+    "name": "SkimmerRake 48",
+    "category": "Pull Rakes",
+    "tagline": "Fast surface cleaning across large water areas.",
+    "description": "A 48-inch-wide, easy-pulling surface rake for ponds, fountains and commercial pools, in either Tuff Duty or superfine Silt mesh.",
+    "frame": "48 in. W × 10 in. D",
+    "applications": ["Professional", "Commercial"],
+    "image": "assets/images/skimmerrake-48.webp",
+    "replacementNote": "Add RK before the whole-product code for a ReNew Kit (example: RKSKR48TD). Spring Lock SL.",
+    "options": [
+      {"bag":"Tuff Duty","depth":"10 in.","code":"SKR48TD"},
+      {"bag":"Silt","depth":"10 in.","code":"SKR48SLT"}
+    ]
+  },
+  {
+    "slug": "underwater-acid-wash",
+    "name": "Underwater Acid Wash",
+    "category": "Stain Removers",
+    "tagline": "True acid-wash results without draining the pool.",
+    "description": "A continuous-feed siphon designed for service professionals. Includes 4-inch and 14-inch heads plus a 25-foot quick-siphon tube for spot, large-area or full-pool work.",
+    "applications": ["Professional", "Commercial"],
+    "image": "assets/images/underwater-acid-wash.webp",
+    "featured": true,
+    "options": [{"bag":"Tool","depth":"4 and 14 in. heads","code":"UAW"}]
+  },
+  {
+    "slug": "out-spot",
+    "name": "Out Spot",
+    "category": "Stain Removers",
+    "tagline": "Fast, focused removal for small pool stains.",
+    "description": "A self-contained acid reservoir that removes fresh rust spots and small stains quickly while helping protect plaster from harsh, gouging stones.",
+    "applications": ["Professional"],
+    "image": "assets/images/out-spot.webp",
+    "options": [{"bag":"Tool","depth":"Up to 20 min. use","code":"OS"}]
+  },
+  {
+    "slug": "tile-scrubber",
+    "name": "Tile Scrubber",
+    "category": "Tile Scrubbers",
+    "tagline": "Soap-dispensing pads reach where brushes cannot.",
+    "description": "A double-thick, replaceable pad system that reaches under cantilever decks and into tight corners. Available with a five-foot pole or quick-connect fitting.",
+    "applications": ["Professional", "Residential", "Commercial"],
+    "image": "assets/images/tile-scrubber.webp",
+    "featured": true,
+    "options": [
+      {"bag":"Tool","depth":"5-foot pole","code":"TSW5"},
+      {"bag":"Tool","depth":"Quick connect","code":"TSQC"},
+      {"bag":"Part","depth":"Long Reach Extension","code":"TSLR"},
+      {"bag":"Part","depth":"Superfine RePad","code":"RPSF"},
+      {"bag":"Part","depth":"Fine RePad","code":"RPF"},
+      {"bag":"Part","depth":"Coarse RePad","code":"RPC"},
+      {"bag":"Part","depth":"Jumbo pads: superfine / fine / coarse","code":"JRPSF / JRPF / JRPC"}
+    ]
+  },
+  {
+    "slug": "non-clog-ball",
+    "name": "Non Clog Ball",
+    "category": "Skimmer Accessories",
+    "tagline": "A simple strainer that keeps debris moving safely.",
+    "description": "A leaf-and-debris strainer for skimmers without baskets. Fits over the diverter valve or threads into the skimmer fitting.",
+    "applications": ["Professional", "Residential", "Commercial"],
+    "image": "assets/images/non-clog-ball.webp",
+    "options": [{"bag":"Skimmer","depth":"Skimmer enhancement","code":"NCB"}]
+  },
+  {
+    "slug": "wonder-weir",
+    "name": "Wonder Weir",
+    "category": "Skimmer Accessories",
+    "tagline": "Effective surface skimming, even at very low suction.",
+    "description": "A double-blade foam replacement weir suited to automatic suction cleaners and multi-speed pumps. The 12-inch model trims to fit.",
+    "applications": ["Professional", "Residential", "Commercial"],
+    "image": "assets/images/wonder-weir.webp",
+    "options": [
+      {"bag":"Skimmer","depth":"8 3/8 in.","code":"83/8WW"},
+      {"bag":"Skimmer","depth":"12 in. trimmable","code":"12WW"}
+    ]
+  }
+]

@@ -50,6 +50,7 @@ h3 { font-size: 1.75rem; }
 .site-header { position: sticky; top: 0; z-index: 50; border-bottom: 1px solid rgba(12, 54, 87, .12); background: rgba(255, 255, 255, .96); backdrop-filter: blur(14px); }
 .site-header__inner { height: 86px; display: flex; align-items: center; justify-content: space-between; }
 .brand { width: 270px; display: block; }
+.brand img { width: 100%; height: auto; }
 .main-nav { display: flex; align-items: center; gap: 30px; font-size: .88rem; font-weight: 600; }
 .main-nav a { position: relative; text-decoration: none; }
 .main-nav a:not(.nav-contact)::after { position: absolute; content: ""; left: 0; right: 100%; bottom: -8px; height: 2px; background: var(--blue); transition: right .2s ease; }
@@ -149,9 +150,12 @@ h3 { font-size: 1.75rem; }
 .heritage-photo figcaption { margin-top: 17px; color: #635938; font-size: .72rem; letter-spacing: .06em; }
 .story-copy h2 { color: var(--navy); }
 .story-copy > p:not(.lead) { color: var(--muted); }
-.family-story__grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 110px; }
+.family-story__grid { display: grid; grid-template-columns: .92fr 1.08fr; gap: 90px; align-items: start; }
 .family-story h2 { margin: 0; }
 .family-story p { color: #d9e6ec; font-size: 1.04rem; }
+.family-photo { position: relative; margin: 42px 0 0; padding: 10px 10px 38px; color: var(--navy); background: var(--white); box-shadow: 0 24px 55px rgba(0, 15, 27, .26); transform: rotate(-1deg); }
+.family-photo img { width: 100%; aspect-ratio: 669 / 538; object-fit: cover; }
+.family-photo figcaption { position: absolute; left: 16px; bottom: 9px; color: #586b76; font-size: .66rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
 .names { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; margin-top: 38px; background: rgba(255,255,255,.16); }
 .names span { display: flex; flex-direction: column; padding: 18px; background: var(--navy); color: #bcd0d9; font-size: .75rem; }
 .names b { color: var(--white); font-family: var(--font-display); font-size: 1.35rem; }

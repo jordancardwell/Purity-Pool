@@ -26,7 +26,7 @@ function Header() {
     </div>
     <header class="site-header">
       <div class="container site-header__inner">
-        <a href="./" class="brand route-link" aria-label="Purity Pool home"><img src="assets/logo.svg" alt="Purity Pool" /></a>
+        <a href="./" class="brand route-link" aria-label="Purity Pool home"><img src="assets/logo-catalog.png" alt="Purity Pool" /></a>
         <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span><span class="sr-only">Menu</span></button>
         <nav id="main-nav" class="main-nav" aria-label="Main navigation">
           <a class="route-link" href="./">Home</a>
@@ -50,7 +50,7 @@ function Footer() {
     </section>
     <footer class="footer">
       <div class="container footer__grid">
-        <div class="footer__brand"><img src="assets/logo.svg" alt="Purity Pool" /><p>Professional-quality pool tools designed and manufactured by a family business in Northern California.</p></div>
+        <div class="footer__brand"><img src="assets/logo-catalog.png" alt="Purity Pool" /><p>Professional-quality pool tools designed and manufactured by a family business in Northern California.</p></div>
         <div><h3>Explore</h3><a class="route-link" href="?page=catalog">Digital Catalog</a><a class="route-link" href="?page=categories">Product Categories</a><a class="route-link" href="?page=about">Company History</a></div>
         <div><h3>Contact</h3><a href="tel:18002571961">800-257-1961</a><a href="mailto:info@puritypool.com">info@puritypool.com</a><span>Mon–Fri · 9–5 Pacific</span></div>
       </div>
@@ -127,7 +127,7 @@ function About() {
       </div>
     </section>
     <section class="section section--navy family-story">
-      <div class="container family-story__grid"><div><span class="eyebrow eyebrow--gold">A true family business</span><h2>Still designing.<br />Still improving.</h2></div><div><p>Purity Pool is led by Dick’s son Rich Gross, President and General Manager; daughter Kate Boilon, Operations Manager; and wife Julie, Business Manager.</p><p>Dick remains passionately involved in product development—still testing, adjusting and asking how a tool can work better.</p><div class="names"><span><b>Rich Gross</b>President & General Manager</span><span><b>Kate Boilon</b>Operations Manager</span><span><b>Julie</b>Business Manager</span><span><b>Dick Gross</b>Founder & Product Development</span></div></div></div>
+      <div class="container family-story__grid"><div class="family-story__intro"><span class="eyebrow eyebrow--gold">A true family business</span><h2>Still designing.<br />Still improving.</h2><figure class="family-photo"><img src="assets/images/purity-pool-team.webp" alt="Purity Pool family team: Kate Hughes, Rich Gross, Julie and founder Dick Gross" /><figcaption>The Purity Pool family team</figcaption></figure></div><div><p>Purity Pool is led by Dick’s son Rich Gross, President and General Manager; daughter Kate Hughes, Operations Manager; and wife Julie, Business Manager.</p><p>Dick remains passionately involved in product development—still testing, adjusting and asking how a tool can work better.</p><div class="names"><span><b>Rich Gross</b>President & General Manager</span><span><b>Kate Hughes</b>Operations Manager</span><span><b>Julie</b>Business Manager</span><span><b>Dick Gross</b>Founder & Product Development</span></div></div></div>
     </section>
     <section class="section timeline-section"><div class="container"><span class="eyebrow">Built over generations</span><div class="timeline"><div><b>1951</b><p>Dick Gross begins his career in the pool industry.</p></div><div><b>1961</b><p>Purity Pool Service is founded.</p></div><div><b>1971</b><p>The first turned-edge pool net becomes the Ultra-Lite lineage.</p></div><div><b>Mid-1980s</b><p>Purity Pool shifts completely to manufacturing professional tools.</p></div><div><b>Today</b><p>The family manufactures in Northern California.</p></div></div></div></section>`;
 }
